@@ -47,3 +47,11 @@ The MrBayes C source code uses [Whitesmiths indentation](https://en.wikipedia.or
         }
 
 - Long argument lists in function declarations are not currently broken.
+
+- Variable declarations in functions occur at the top of the function.
+
+- Variable names are indented by 16 spaces from the start of the current block:
+
+        typename        variable;
+        othertypename   othervariable;
+        <----- 16 ----->
