@@ -26,9 +26,11 @@ Other than that, we also try to adhere to the following formatting criteria:
 
 - Indent width is 4 spaces (no tabs).
 
-- Outer parens are padded with space on the outside:
+- Outer parens are padded with space on the outside as to not attach:
 
         function (arguments);
+
+        if ((type *) variable == variable)
 
 - Operators are padded with spaces:
 
