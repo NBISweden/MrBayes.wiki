@@ -1,5 +1,3 @@
-# MrBayes source code style guide
-
 The MrBayes C source code uses a modified [Whitesmiths indentation](https://en.wikipedia.org/wiki/Indent_style#Whitesmiths_style) style.
 
  
