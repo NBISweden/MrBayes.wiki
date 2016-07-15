@@ -30,7 +30,10 @@ The MrBayes C source code uses [Whitesmiths indentation](https://en.wikipedia.or
 
         function (arguments);
 
-- Operators are padded with spaces.
+- Operators are padded with spaces:
+
+        (i * j) / 2
+
 - The pointer operator is attached to the variable, not the type name.
 - Blocks of just one line do not have braces.
 
