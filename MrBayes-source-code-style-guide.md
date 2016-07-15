@@ -8,7 +8,7 @@ The MrBayes C source code uses a modified [Whitesmiths indentation](https://en.w
             /* for-loop body */
             }
 
-    _Except_ for functions, i.e.
+    _Except_ for function bodies, i.e.
 
         int function (arguments)
         {
@@ -44,7 +44,7 @@ The MrBayes C source code uses a modified [Whitesmiths indentation](https://en.w
         #   endif
         }
 
-- Long argument lists in function declarations are not currently broken.
+- Long argument lists in function declarations and function calls are not currently broken.
 
 - Variable declarations in functions occur at the top of the function.
 
